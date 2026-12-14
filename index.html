@@ -373,7 +373,7 @@ function copiar(t,b,orig){
    Lê a planilha do Google (publicada como CSV) com as colunas: Data (dd/mm/aaaa) | Mensagem | Referência.
    Textos bíblicos na tradução ARA (Almeida Revista e Atualizada, © Sociedade Bíblica do Brasil), digitados pela igreja.
    Se não houver mensagem para a data de hoje, a faixa não aparece. */
-const MENSAGENS_CSV_URL = '';
+const MENSAGENS_CSV_URL = 'palavra-do-dia.csv'; // HOMOLOGAÇÃO: arquivo de teste no repositório; trocar pelo link CSV da planilha do Google quando estiver pronta
 (function(){
   if(!MENSAGENS_CSV_URL) return;
   const box=document.getElementById('msgdia'), el=document.getElementById('msgtxt'), hoje=new Date();
