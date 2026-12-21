@@ -13,7 +13,6 @@ O Cloudflare publica sozinho: mudança no ramo `dev` → atualiza o link de test
 | `logo.png` | Selo da IEMI |
 | `qrcode-pix.png` | QR Code PIX validado (chave CNPJ) – **não trocar sem conferir com a Tesouraria** |
 | `og-image.png` | Imagem que aparece ao compartilhar o link (WhatsApp, Instagram, Facebook) |
-| `palavra-do-dia.csv` | Mensagens de **teste** da faixa "Palavra do dia" (só no `dev`) |
 | `robots.txt`, `sitemap.xml` | Indexação no Google |
 | `galeria-apps-script.gs` | Script do Google Apps Script que lista as fotos da pasta "IEI 2026 > SITE" no Drive (não é publicado no site) |
 
